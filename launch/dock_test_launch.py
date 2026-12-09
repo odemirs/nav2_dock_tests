@@ -49,7 +49,7 @@ SPAWN_ROLL, SPAWN_PITCH, SPAWN_YAW = "0.00", "0.00", "0.00"
 ROBOT_NAME = "turtlebot3_waffle"
 
 # Synthetic dock detection
-# Ground truth must match home_dock in the parameter file.
+# Ground truth must match dock1 and dock2 in the parameter file.
 DOCK_X, DOCK_Y, DOCK_YAW = 1.05, 2.0, 0.0
 DOCK_DETECTION_RATE = 20.0
 # Gaussian noise added to each published detection.
