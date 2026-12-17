@@ -582,6 +582,9 @@
       v_linear_min: 0.1
       v_linear_max: 0.1
       v_angular_max: 0.5
+      projection_time: 5.0
+      simulation_time_step: 0.1
+      dock_collision_threshold: 0.6
 
     graceful2:
       plugin: "opennav_docking::GracefulController"
@@ -590,14 +593,9 @@
       v_linear_min: 0.1
       v_linear_max: 0.15
       v_angular_max: 0.5
-
-    # Default controller, always loaded
-    controller:
-      k_phi: 3.0
-      k_delta: 2.0
-      v_linear_min: 0.1
-      v_linear_max: 0.1
-      v_angular_max: 0.5
+      projection_time: 5.0
+      simulation_time_step: 0.1
+      dock_collision_threshold: 0.6
 
     # Collision checking, shared by all controllers
     controller_manager:
@@ -605,9 +603,6 @@
       costmap_topic: "local_costmap/costmap_raw"
       footprint_topic: "local_costmap/published_footprint"
       transform_tolerance: 0.1
-      projection_time: 5.0
-      simulation_time_step: 0.1
-      dock_collision_threshold: 0.6
 
 /**/loopback_simulator:
   ros__parameters:
